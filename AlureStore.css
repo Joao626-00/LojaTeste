@@ -1,0 +1,888 @@
+@import url(https://fontes.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap);
+
+
+html {
+    scroll-behavior: smooth;
+    /*Define o comportamento de rolagem suave para a página.*/
+}
+
+*{
+    margin: 0;                                              /* cuida da margen */
+    padding: 0;   
+    box-sizing: border-box;
+    font-family: 'Spartan',sans-serif;                       /*cuida da fonte do texto*/
+}
+
+h1{
+    font-size: 50px; 
+    line-height: 64px;
+    color: black;
+}
+
+h2{
+    font-size: 46px;
+    line-height: 54px;
+    color: black;
+}
+
+h4{
+    font-size: 20px; 
+    color: black;
+}
+
+
+h6{
+    font-weight: 700;
+    font-size: 12px;
+  
+}
+p{
+    font-size: 16px;
+    color: gray;
+    margin: 15px 0 20px 0;
+}
+
+.section-p1{
+    padding: 40px 80px;
+
+}
+.section-m1{
+    margin: 40px 0;
+}
+
+button.white{
+    font-size: 13px;
+    font-weight: 600;
+    padding: 11px 18px;
+    color: #fff;
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid #fff;
+    outline: none;
+    transition: 0.2s;
+
+}
+
+body{
+    font-family: "Playfair Display", serif;
+    /*Define a fonte, as formas das letras.*/
+    margin: 0;
+    /*Cria espaços entre os elementos*/
+    padding: 0;
+    /*Usadas para geral espaço ao redor do conteúdo de um elemento*/
+    width: 100%;
+    
+}
+.logo{
+    width: 250px; /* largura */
+    height: 150px; /* altura */
+    margin-bottom: 30px;  /* margem inferior */
+    
+}
+
+.logo:hover{
+    box-shadow: 0 10px 15px yellow; /* sombra ao passar o mouse */
+    border-radius: 50%; /* borda arredondada */
+    transition: 1s ease;  /* transição suave */
+    
+
+}
+
+.footerlogo{
+    width: 250px;
+    height: 150px;
+    margin-bottom: 30px;
+    
+   
+    
+   
+
+}
+.footerlogo:hover{
+    box-shadow: 0 10px 15px #ff1eb0;
+    border-radius: 50%;
+    transition: 1s ease;
+
+
+}
+
+i{
+    color: black;  /* cor dos ícones */
+}
+/* Header Start */
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    background: #ff1eb0;
+    /*box-shadow: 0 5px 15px yellow;*/
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+}
+
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#navbar li{
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+
+}
+
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+#navbar li a:hover, 
+#navbar li a.active{
+    color:yellow;
+
+}
+#navbar li a.active::after,
+#navbar li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background-color:yellow;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+
+#mobile{
+    display: none;
+    align-items: center;
+}
+
+#close{ 
+    display: none;
+}
+
+/*Home page*/
+#hero{                                      /* (#) para puxar o valor de ID da tag */
+    background-image: url("./casaco-ela-casaco-de-la-com-detalhe-de-pesponto-marrom-p-1734456732777.jpg");
+    height: 90vh; /* altura da seção hero */
+    width: 100%; /* largura da seção hero */
+    background-size: cover; /* cobre toda a área disponível */
+    background-position: top 25% right 0;   /* posição da imagem */
+    padding: 0 80px;/* espaçamento interno */
+    display: flex;  /* define um contêiner flexível */
+    flex-direction: column; /* organiza os itens em coluna */
+    align-items: flex-start;    /* alinha os itens ao início */
+    justify-content: center; /* centraliza os itens verticalmente */
+
+}
+
+
+h4{
+    padding-bottom: 15px;
+}
+h1{
+        /*color: rgb(203, 15, 169);*/
+        color:yellow;
+}
+h2{
+    color:  #ff1eb0;
+}
+
+#hero button{
+  
+    background-color: transparent; /* cor de fundo transparente */
+    color: yellow;
+    border: 0;
+    padding: 14px 80px 14px 65px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+
+}
+
+
+.ifcon{
+    color: white;
+}
+#feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#feature .fe-box{
+    width: 180px;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 20px 20px 34px rgb(0, 0, 0, 0.04);
+    border: 1px solid #cce7d0;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+#feature .fe-box:hover{
+     box-shadow: 15px 15px 54px rgb(70, 62, 221, 0.1);
+
+}
+
+#feature .fe-box img{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#feature .fe-box h6{
+    display: inline-block;
+    padding: 9px 8px 6px 8px;
+    line-height: 1;
+    border-radius: 4px;
+    color: #088178;
+    background-color: #fddde4;
+}
+#feature .fe-box:nth-child(2) h6{
+    background-color: #a3f375;
+}
+
+#feature .fe-box:nth-child(3) h6{
+    background-color: #cdebbc;
+}
+
+#feature .fe-box:nth-child(4) h6{
+    background-color: #cdd4f8;
+}
+
+#feature .fe-box:nth-child(5) h6{
+    background-color: #f6dbf6;
+}
+
+#feature .fe-box:nth-child(6) h6{
+    background-color: #fff2e5;
+}
+#product1 .pro-container{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+
+}
+#product1{
+    text-align: center;
+}
+#product1 .pro{
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #cce7d0;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgb(0, 0, 0, 0.02);
+    margin: 15px 0;
+    transition: 0.2s ease;
+    position: relative;
+
+}
+
+#product1 .pro:hover{
+     box-shadow: 20px 20px 30px rgba(194, 3, 133, 0.06);
+
+}
+
+#product1 .pro img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+#product1 .pro .des{
+    text-align: start;
+    padding: 10px 0;
+}
+#product1 .pro .des span{
+    color: #060606;
+    font-size: 12px;
+}
+#product1 .pro .des h5{
+    padding-top: 7px;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+#product1 .pro .des i{
+    font-size: 12px;
+    color: rgb(243, 181, 25);
+}
+#product1 .pro .des h4{
+    padding-top: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #088178;
+}
+/*#product1 .pro fa-solid fa-cart-shopping {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    background-color: #0be72c;
+    border-radius: 50px;
+    font-weight: 500;
+    color: #088178 ;
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+    border: 1px solid #16f036;
+}*/
+
+#banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url("./make01.jpg");
+    /*background-repeat: no-repeat;*/
+    width: 100%;
+    height: 40vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;  
+}
+#banner h4{
+    color: #fff;
+    font-size: 16px;
+}
+
+#banner h2{
+    color: #fff;
+    font-size: 30px;
+    padding: 10px 0;
+} 
+
+#banner h2 span{
+    color: #FFFFFF;
+background: transparent;
+text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #FFF, 0 0 20px #ff1eb0,
+ 0 0 30px #ff1eb0, 0 0 40px#ff1eb0, 0 0 55px #ff1eb0, 0 0 75px #ff1eb0;
+   
+}
+#banner button:hover{
+    background: #088178;
+
+}
+#sm-banner{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#sm-banner .banner-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: url("./make.webp");
+    /*background-repeat: no-repeat;*/
+    min-width: 580px;
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+
+}
+#sm-banner .banner-box2{
+    background-image: url('./make02.webp');
+
+}
+
+#sm-banner h4{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+
+}
+
+#sm-banner h2{
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+
+}
+#sm-banner span{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 15px;
+
+}
+
+#sm-banner .banner-box:hover button{
+    background: #088178;
+    border: 1px solid #088178;
+} 
+
+#banner3{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 80px;
+}
+
+#banner3 .banner-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: url("./pauta-maquiagem-alem-da-beleza_freepik-626x413.jpg");
+    /*background-repeat: no-repeat;*/
+    min-width: 30%;
+    height: 30vh;
+    background-size: cover;
+    background-position: center; 
+    padding: 20px;
+    margin-bottom: 20px;
+
+}
+
+#banner3 .banner-box2{
+     background-image: url("./photo-1516975080664-ed2fc6a32937.jpeg");
+
+}
+
+#banner3 .banner-box3{
+     background-image: url("./makeup01-1024x683.jpg");
+
+}
+
+#banner3 h2{
+    color: #fff;
+    font-weight: 900;
+    font-size: 22px;
+}
+
+#banner3 h3{
+    color: #ec544e;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+
+
+#newsletter{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    background-image: url("./Email\ 04.jpg");
+    background-repeat: no-repeat;
+    background-position: 20% 15%;
+    background-color: #041e42;
+}
+
+#newsletter h4{
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+}
+
+#newsletter p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+#newsletter p span{
+    color: #ffbd27;
+}
+
+#newsletter .form{
+    display: flex;
+    width: 40%;
+}
+
+#newsletter input{
+    height: 3.125rem;
+    padding: 0 1.25rem;
+    font-size: 14px;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    outline: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+#newsletter button{
+    background-color: #088178;
+    color: #fff;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #041e42;
+}
+
+footer .col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer h4{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+footer p{
+    font-size: 13px;
+    margin: 0 0 8px 0;
+}
+
+footer a {
+    font-size: 13px;
+    text-decoration: none;
+    color: rgb(165, 165, 163);
+    margin-bottom: 10px;
+}
+
+footer .follow{
+    margin-top: 20px;
+}
+
+footer .follow i{
+    color: #60d8a4;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+footer .install .row img{   /* imagens das lojas */
+    width: 140px;
+    height: 40px;
+    border: 1px solid #088178;  
+    border-radius: 6px;
+}
+
+footer .install img{
+    margin: 10px 0 15px 0;
+}
+
+footer .follow i:hover,
+footer a:hover {
+    color: #ff1eb0;
+    text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #FFF, 0 0 20px #ff1eb0,
+ 0 0 30px #ff1eb0, 0 0 40px#ff1eb0, 0 0 55px #ff1eb0, 0 0 75px #ff1eb0;
+}
+
+footer .copyright{
+    width: 100%;
+    text-align: center;
+}
+
+/*Shoop page*/
+
+#page-header{
+    background-image: url('./banner04.jpg');
+    width: 100%;
+    height: 40vh;
+    background-size: cover;
+    display: flex;
+    justify-content: center;  
+    text-align: center;
+    flex-direction: column;
+    padding: 14px;
+
+}
+#page-header h2,
+#page-header p{
+    color:#000;
+}
+#pagination{
+    text-align: center;
+}
+
+#pagination a{
+    text-decoration: none;
+    background-color: #ff1eb0;
+    padding: 15px 20px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 600;
+}
+
+#pagination a i{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+/*Single Product*/
+#prodetails{
+    display: flex;
+    margin-top: 15px;
+}
+#prodetails .single-pro-image{
+    width: 40%;
+    margin-right: 50px;
+
+}
+
+.small-img-group{
+    display: flex;
+    justify-content: space-between;
+}
+
+.small-img-col{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+
+#prodetails .single-pro-details{
+    width: 50%;
+    padding-top: 30px;
+
+}
+
+#prodetails .single-pro-details h4{
+    padding: 40px 0 20px 0;
+
+}
+
+#prodetails .single-pro-details h2{
+   font-size: 26px;
+
+}
+
+#prodetails .single-pro-details select{
+    display: block;
+    padding: 5px 10px;
+    margin-bottom: 10px ;
+
+}
+
+#prodetails .single-pro-details input{
+   width: 40px;
+   height: 50px;
+   padding-left: 10px;
+   font-size: 16px;
+   margin-right: 10px;
+   border-radius: 4px;
+   text-align: center;
+}
+
+#prodetails .single-pro-details input:focus{
+    outline: none;
+}
+
+
+
+#prodetails .single-pro-details button{
+    background:#ff1eb0;
+    color: #fff;
+    border: 0;
+    padding: 14px 14px 14px 14px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+#prodetails .single-pro-details span{
+    line-height: 25px;
+
+}
+
+
+
+/* Start Media Query */  
+@media (max-width: 799px){ /* para telas com largura máxima de 799px */
+    .section-p1{
+        padding: 40px 40px;
+    }
+
+
+    #navbar{    /* seleciona o elemento com ID "navbar" */
+        display: flex; /* define um contêiner flexível */
+        flex-direction: column; /* organiza em coluna */
+        align-items: flex-start; /* alinha ao início */
+        justify-content: flex-start; /* alinha ao início */
+        position: fixed; /* posição fixa */
+        top: 0; /* posição do topo */
+        right: -300px; /* posição inicial fora da tela */
+        height: 100vh; /* altura do menu */
+        width: 300px; /* largura do menu */
+        background-color: gray; /* cor do menu */        
+        box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);  /* sombra do menu */
+        padding: 80px 0 0 10px; /* espaçamento interno */
+        transition: 0.4s ease; /* transição suave */
+    }
+
+    #navbar.active{ /* quando o menu estiver ativo */
+        right: 0px; /* posição visível */
+         box-shadow: 0 40px 60px rgba(255, 255, 47, 0.98);
+        /* move o menu para a tela */
+      
+        
+    }
+
+    #navbar li{
+        margin-bottom: 25px;
+    }
+    
+    
+
+    #mobile{
+        display: flex;  
+        align-items: center;
+    }
+    
+    #mobile i{
+        color: #1a1a1a;
+        font-size: 24px;
+        padding-left: 20px;
+    }
+    
+    #close{
+        display: initial;
+        position: absolute; /* posição absoluta */
+        top: 30px;          /* distância do topo */
+        left: 30px;         /* distância da esquerda */
+        color: #222;       /* cor do ícone */
+        font-size: 24px;   /* tamanho do ícone */   
+
+    }
+    #lg-gab{
+        display: none;
+    }
+    #hero{                                      /* (#) para puxar o valor de ID da tag */
+        height: 70vh; /* altura da seção hero */
+        padding: 0 80px;/* espaçamento interno */
+        background-position: top 30% right 30%;
+    }
+    #feature{
+        justify-content: center;
+        
+    }
+    #feature .fe-box{
+        margin: 15px 15px;
+    }
+
+    #product1 .pro-container{
+        justify-content: center;
+    }
+    #product1 .pro{
+        margin: 15px ;
+    }
+    #banner{
+        height: 20vh;
+    }
+    #sm-banner .banner-box{
+        min-width: 100%;
+        height: 30vh;
+    }
+    #banner3{
+        padding: 0 40px;
+    }
+    #banner3 .banner-box{
+        width: 28%;
+    }
+    #newsletter .form{
+        width: 70%;
+    }
+
+
+}
+
+@media (max-width:477px) {
+    .section-p1{
+        padding: 20px;
+    }
+    #header{
+        padding: 10px 30px;
+    }
+    h1{
+        font-size: 38px;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+    
+    #hero{
+        padding: 0 20px;
+        background-position:55%;
+    }
+
+    #feature{
+       justify-content: space-between;
+    }
+     
+    #feature .fe-box{
+        width: 155px;
+        margin:0 0 15px 0;
+    }
+    #product1 .pro{
+        width: 100%;
+    }
+    #banner{
+        height: 40vh;
+    }
+    #sm-banner .banner-box{
+        height: 40vh;
+    }
+    #sm-banner .banner-box2{
+      margin-top: 20px;
+    }
+    #banner3{
+        padding: 0 20px;
+    }
+    #banner3 .banner-box{
+        width: 100%;
+    }
+
+    #newsletter{
+        padding: 40px 20px;
+    }
+
+    #newsletter .form{
+        width: 100%;
+    }
+
+    footer .copyright{
+            text-align: start;
+    }
+
+   /* Single Product*/
+   #prodetails{
+    display: flex;
+    flex-direction: column;
+   }
+   #prodetails .single-pro-image{
+    width: 100%;
+    margin-right: 0px;
+   }
+    #prodetails .single-pro-details{
+        width: 100%;
+    }
+}
+
+
+
+
+
+
